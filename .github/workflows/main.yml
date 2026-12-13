@@ -1,0 +1,6 @@
+name: Yapay Zeka PR Analizi
+
+on:
+  workflow_dispatch:
+    inputs:
+      openai_api_key:—
